@@ -10,7 +10,7 @@ https://raw.githubusercontent.com/compostrap/sidebar-skeleton/master/demo.html
 
 | Color         | class              |
 | ------------- | ------------------ |
-| ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `#f03c15`  | white              |
+| ![#fff](https://placehold.it/15/f03c15/000000?text=+) `#fff`  | white              |
 | Content Cell  | sidebar--gray-100  |
 | Content Cell  | sidebar--gray-200  |
 | Content Cell  | sidebar--gray-300  |
