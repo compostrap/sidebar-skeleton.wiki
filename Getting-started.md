@@ -4,9 +4,12 @@ Simple and fast sidebar skeleton is build on Bootstrap. So you should be aware o
 The advantage is also knowledge of sass, npm, grunt.
 
 ## See the html template code
+
 https://raw.githubusercontent.com/compostrap/sidebar-skeleton/master/demo.html
 
 ## Overview of sidebar background colors
+
+Colors are the same as bootstrap.
 
 | Color         | Class name         |
 | ------------- | ------------------ |
