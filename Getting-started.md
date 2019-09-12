@@ -8,7 +8,7 @@ https://raw.githubusercontent.com/compostrap/sidebar-skeleton/master/demo.html
 
 ## Overview of sidebar colors
 
-| Color         | class              |
+| Color         | Class name         |
 | ------------- | ------------------ |
 | ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) `#ffffff`  | sidebar--white     |
 | ![#f8f9fa](https://placehold.it/15/f8f9fa/000000?text=+) `#f8f9fa`  | sidebar--gray-100  |
@@ -21,3 +21,13 @@ https://raw.githubusercontent.com/compostrap/sidebar-skeleton/master/demo.html
 | ![#343a40](https://placehold.it/15/343a40/000000?text=+) `#343a40`  | sidebar--gray-800  |
 | ![#212529](https://placehold.it/15/212529/000000?text=+) `#212529`  | sidebar--gray-900  |
 | ![#000000](https://placehold.it/15/000000/000000?text=+) `#000000`  | sidebar--black     |
+| ![#007bff](https://placehold.it/15/007bff/000000?text=+) `#007bff`  | sidebar--blue      |
+| ![#6610f2](https://placehold.it/15/6610f2/000000?text=+) `#6610f2`  | sidebar--indigo    |
+| ![#6f42c1](https://placehold.it/15/6f42c1/000000?text=+) `#6f42c1`  | sidebar--purple    |
+| ![#e83e8c](https://placehold.it/15/e83e8c/000000?text=+) `#e83e8c`  | sidebar--pink      |
+| ![#dc3545](https://placehold.it/15/dc3545/000000?text=+) `#dc3545`  | sidebar--red       |
+| ![#fd7e14](https://placehold.it/15/fd7e14/000000?text=+) `#fd7e14`  | sidebar--orange    |
+| ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) `#ffc107`  | sidebar--yellow    |
+| ![#28a745](https://placehold.it/15/28a745/000000?text=+) `#28a745`  | sidebar--green     |
+| ![#20c997](https://placehold.it/15/20c997/000000?text=+) `#20c997`  | sidebar--teal      |
+| ![#17a2b8](https://placehold.it/15/17a2b8/000000?text=+) `#17a2b8`  | sidebar--cyan      |
