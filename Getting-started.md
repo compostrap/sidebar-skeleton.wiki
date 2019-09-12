@@ -25,5 +25,5 @@ The advantage is also knowledge of sass, npm, grunt.
 <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
 
 <!-- sidebar js -->
-<script src="dist/js/sidebar.menu.js"></script>
+<script src="dist/js/sidebar.js"></script>
 ```
