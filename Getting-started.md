@@ -10,7 +10,7 @@ https://raw.githubusercontent.com/compostrap/sidebar-skeleton/master/demo.html
 
 | Color         | class              |
 | ------------- | ------------------ |
-| <span style="background-color: #f8f9fa; padding: 5px; display: block; border: 1px solid #ebebeb;"></span>  | white              |
+| <p style="background-color: #f8f9fa; padding: 5px; display: block; border: 1px solid #ebebeb;"></p>  | white              |
 | Content Cell  | sidebar--gray-100  |
 | Content Cell  | sidebar--gray-200  |
 | Content Cell  | sidebar--gray-300  |
