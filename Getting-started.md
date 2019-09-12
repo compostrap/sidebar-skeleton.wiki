@@ -6,7 +6,7 @@ The advantage is also knowledge of sass, npm, grunt.
 ## See the html template code
 https://raw.githubusercontent.com/compostrap/sidebar-skeleton/master/demo.html
 
-## Overview of sidebar colors
+## Overview of sidebar background colors
 
 | Color         | Class name         |
 | ------------- | ------------------ |
