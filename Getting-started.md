@@ -20,3 +20,4 @@ https://raw.githubusercontent.com/compostrap/sidebar-skeleton/master/demo.html
 | ![#495057](https://placehold.it/15/495057/000000?text=+) `#495057`  | sidebar--gray-700  |
 | ![#343a40](https://placehold.it/15/343a40/000000?text=+) `#343a40`  | sidebar--gray-800  |
 | ![#212529](https://placehold.it/15/212529/000000?text=+) `#212529`  | sidebar--gray-900  |
+| ![#000000](https://placehold.it/15/000000/000000?text=+) `#000000`  | sidebar--black     |
