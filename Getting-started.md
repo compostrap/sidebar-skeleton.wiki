@@ -10,7 +10,7 @@ https://raw.githubusercontent.com/compostrap/sidebar-skeleton/master/demo.html
 
 | Color         | class              |
 | ------------- | ------------------ |
-| ![#fff](https://placehold.it/15/fff/000000?text=+) `#fff`  | white              |
+| ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) `#ffffff`  | sidebar--white     |
 | ![#f8f9fa](https://placehold.it/15/f8f9fa/000000?text=+) `#f8f9fa`  | sidebar--gray-100  |
 | ![#e9ecef](https://placehold.it/15/e9ecef/000000?text=+) `#e9ecef`  | sidebar--gray-200  |
 | ![#dee2e6](https://placehold.it/15/dee2e6/000000?text=+) `#dee2e6`  | sidebar--gray-300  |
