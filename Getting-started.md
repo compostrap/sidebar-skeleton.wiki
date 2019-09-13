@@ -9,7 +9,7 @@ https://raw.githubusercontent.com/compostrap/sidebar-skeleton/master/demo.html
 
 ## Overview of sidebar background colors
 
-Colors are the same as bootstrap. Add more colors in [_colors.scss](https://github.com/compostrap/sidebar-skeleton/blob/master/scss/themes/_colors.scss).
+Colors are the same as bootstrap. Add more colors in [_colors.scss](https://github.com/compostrap/sidebar-skeleton/blob/master/scss/themes/_colors.scss)
 
 | Color         | Class name         |
 | ------------- | ------------------ |
