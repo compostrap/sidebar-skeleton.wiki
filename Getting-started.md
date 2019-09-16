@@ -24,6 +24,7 @@ Colors are the same as bootstrap. Add more colors in [_colors.scss](https://gith
 | ------------- | ------------------ |
 | ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) `#ffffff`  | sidebar-bg-white  |
 | ![#f8f9fa](https://placehold.it/15/f8f9fa/000000?text=+) `#f8f9fa`  | sidebar-bg-light  |
+| ![#212529](https://placehold.it/15/212529/000000?text=+) `#212529`  | sidebar-bg-dark   |
 | ![#007bff](https://placehold.it/15/007bff/000000?text=+) `#007bff`  | sidebar-bg-blue   |
 | ![#6610f2](https://placehold.it/15/6610f2/000000?text=+) `#6610f2`  | sidebar-bg-indigo |
 | ![#6f42c1](https://placehold.it/15/6f42c1/000000?text=+) `#6f42c1`  | sidebar-bg-purple |
