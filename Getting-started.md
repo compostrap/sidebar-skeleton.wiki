@@ -19,6 +19,8 @@ When we use navbar, we extend the class called **wrapper**
 If you use navbar of the same color as the background, we can use right top rounded in sidebar. 
 Just add a class to the sidebar-menu **sidebar-rounded-top-right**
 
+Last but not least, we can add another div with the **sidebar-menu-fixed** class for fixed menu.
+
 ## Overview of sidebar background colors
 
 Colors are the same as bootstrap. Add more colors in [_colors.scss](https://github.com/compostrap/sidebar-skeleton/blob/master/scss/themes/_colors.scss)
