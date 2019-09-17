@@ -16,6 +16,8 @@ When we use navbar, we extend the class called **wrapper**
 | Used         | wrapper-navbar-used  |
 | Used (fixed) | wrapper-navbar-fixed |
 
+## Tips
+
 If you use navbar of the same color as the background, we can use right top rounded in sidebar. 
 Just add a class to the sidebar-menu **sidebar-rounded-top-right**
 
