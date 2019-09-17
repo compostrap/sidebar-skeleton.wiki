@@ -18,10 +18,10 @@ When we use navbar, we extend the class called **wrapper**
 
 ## Other class
 
-| Class name                | Info                          |
-| ------------------------- | ----------------------------- |
-| sidebar-rounded-top-right | Right top rounded in sidebar  |
-| sidebar-menu-fixed        | Fixed menu in sidebar         |
+| Info                         | Class name                 |
+| ---------------------------- | -------------------------- |
+| Right top rounded in sidebar | sidebar-rounded-top-right  |
+| Fixed menu in sidebar        | sidebar-menu-fixed         |
 
 ## Overview of sidebar background colors
 
