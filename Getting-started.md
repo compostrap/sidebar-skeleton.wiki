@@ -9,7 +9,7 @@ https://raw.githubusercontent.com/compostrap/sidebar-skeleton/master/demo.html
 
 ## Customize sidebar when navbar is used
 
-When we use navbar, we extend the class called **wrapper**.
+When we use navbar, we extend the class called **wrapper**
 
 | Navbar       | Class name           |
 | ------------ | -------------------- |
