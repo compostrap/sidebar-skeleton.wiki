@@ -26,12 +26,10 @@ Colors are the same as bootstrap. Add more colors in [_colors.scss](https://gith
 | ![#f8f9fa](https://placehold.it/15/f8f9fa/000000?text=+) `#f8f9fa`  | sidebar-bg-light  |
 | ![#212529](https://placehold.it/15/212529/000000?text=+) `#212529`  | sidebar-bg-dark   |
 | ![#007bff](https://placehold.it/15/007bff/000000?text=+) `#007bff`  | sidebar-bg-blue   |
-| ![#6610f2](https://placehold.it/15/6610f2/000000?text=+) `#6610f2`  | sidebar-bg-indigo |
 | ![#6f42c1](https://placehold.it/15/6f42c1/000000?text=+) `#6f42c1`  | sidebar-bg-purple |
 | ![#e83e8c](https://placehold.it/15/e83e8c/000000?text=+) `#e83e8c`  | sidebar-bg-pink   |
 | ![#dc3545](https://placehold.it/15/dc3545/000000?text=+) `#dc3545`  | sidebar-bg-red    |
 | ![#fd7e14](https://placehold.it/15/fd7e14/000000?text=+) `#fd7e14`  | sidebar-bg-orange |
-| ![#ffc107](https://placehold.it/15/ffc107/000000?text=+) `#ffc107`  | sidebar-bg-yellow |
 | ![#28a745](https://placehold.it/15/28a745/000000?text=+) `#28a745`  | sidebar-bg-green  |
 | ![#20c997](https://placehold.it/15/20c997/000000?text=+) `#20c997`  | sidebar-bg-teal   |
 | ![#17a2b8](https://placehold.it/15/17a2b8/000000?text=+) `#17a2b8`  | sidebar-bg-cyan   |
