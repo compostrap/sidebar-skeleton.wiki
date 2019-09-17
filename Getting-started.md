@@ -18,6 +18,8 @@ When we use navbar, we extend the class called **wrapper**
 
 ## Other class
 
+Optional classes as needed.
+
 | Info                         | Class name                 |
 | ---------------------------- | -------------------------- |
 | Right top rounded in sidebar | sidebar-rounded-top-right  |
