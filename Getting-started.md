@@ -45,4 +45,9 @@ Colors are the same as bootstrap. Add more colors in [_colors.scss](https://gith
 
 ## jQuery toggle
 
-If you would like to have your own toggle button visible at all resolutions, we need to change the class in [sidebar.js](https://github.com/compostrap/sidebar-skeleton/blob/master/dist/js/sidebar.js) from **sidebar-toggle** to **sidebar-toggle-visible**
+If you would like to have your own toggle button visible at all resolutions, we need to change the class in [sidebar.js](https://github.com/compostrap/sidebar-skeleton/blob/master/dist/js/sidebar.js)
+
+| Info                     | Class name              |
+| ------------------------ | ----------------------- |
+| Visible in small devices | sidebar-toggle          |
+| Visible all resolutions  | sidebar-toggle-visible  |
