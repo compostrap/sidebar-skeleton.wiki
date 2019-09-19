@@ -25,6 +25,10 @@ Optional classes as needed.
 | Right top rounded in sidebar | sidebar-rounded-top-right  |
 | Fixed menu in sidebar        | sidebar-menu-fixed         |
 
+## jQuery toggle
+
+If you would like to have your own toggle button visible at all resolutions, we need to change the class in [sidebar.js](https://github.com/compostrap/sidebar-skeleton/blob/master/dist/js/sidebar.js) from **sidebar-toggle** to **sidebar-toggle-visible**
+
 ## Overview of sidebar background colors
 
 Colors are the same as bootstrap. Add more colors in [_colors.scss](https://github.com/compostrap/sidebar-skeleton/blob/master/scss/themes/_colors.scss)
