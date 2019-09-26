@@ -1,14 +1,11 @@
 ## Introduction
-
 Simple and fast sidebar skeleton is build on Bootstrap. So you should be aware of how Bootstrap itself is used.
 The advantage is also knowledge of sass, npm, grunt.
 
 ## See the html template code
-
 https://raw.githubusercontent.com/compostrap/sidebar-skeleton/master/demo.html
 
 ## Customize sidebar when navbar is used
-
 When we use navbar, we extend the class called **wrapper**
 
 | Navbar       | Class name           |
@@ -17,7 +14,6 @@ When we use navbar, we extend the class called **wrapper**
 | Used (fixed) | wrapper-navbar-fixed |
 
 ## Other class
-
 Optional classes as needed.
 
 | Info                         | Class name                 |
@@ -26,7 +22,6 @@ Optional classes as needed.
 | Fixed menu in sidebar        | sidebar-menu-fixed         |
 
 ## Overview of sidebar background colors
-
 Colors are the same as bootstrap. Add more colors in [_colors.scss](https://github.com/compostrap/sidebar-skeleton/blob/master/scss/themes/_colors.scss)
 
 | Color         | Class name         |
@@ -44,7 +39,6 @@ Colors are the same as bootstrap. Add more colors in [_colors.scss](https://gith
 | ![#17a2b8](https://placehold.it/15/17a2b8/000000?text=+) `#17a2b8`  | sidebar-bg-cyan   |
 
 ## jQuery toggle
-
 If you would like to have your own toggle button visible at all resolutions, we need to change the class in [sidebar.js](https://github.com/compostrap/sidebar-skeleton/blob/master/dist/js/sidebar.js)
 
 | Info                     | Class name              |
