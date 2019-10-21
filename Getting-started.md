@@ -13,7 +13,7 @@ When we use navbar, we extend the class called **wrapper**
 
 | Navbar       | Class name           |
 | ------------ | -------------------- |
-| unused       | -                    |
+| unused       | wrapper              |
 | Used         | wrapper-navbar-used  |
 | Used (fixed) | wrapper-navbar-fixed |
 
